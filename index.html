@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pa ti mi amor</title>
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('#no').hover(function(){
+                let arriba = Math.random() * (400 - 1) + 1;
+                let izquierda = Math.random() * (400 - 1) + 1;
+                $(this).css("top", arriba);
+                $(this).css("left", izquierda);
+            });
+        });
+
+        function diSi(){
+            document.getElementById('si').style.display = 'block';
+        }
+    </script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+        .contenedor {
+            position: relative;
+        }
+        .opciones {
+            margin-top: 20px;
+        }
+        .op {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 10px;
+            background: #3498db;
+            color: rgb(253, 253, 253);
+            border-radius: 5px;
+            cursor: pointer;
+            position: absolute;
+        }
+        #no {
+            position: absolute;
+        }
+        #si {
+            display: none;
+            margin-top: 50px;
+            font-size: 20px;
+            color: rgb(0, 128, 0);
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <div class="titulo">
+            <h1>¿Quieres dormir conmigo?💘🫦</h1>
+        </div>
+        <div class="opciones">
+            <div onclick="diSi()" class="op" style="position:relative;">Si</div>
+            <div id="no" class="op">No</div>
+        </div>
+        <div id="si" class="respuesta">
+            <h2>Sabía que querrías dormir conmigo💘🫦🔥</h2>
+        </div>
+    </div>
+</body>
+</html>
